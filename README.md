@@ -7,6 +7,7 @@ Source of [artemiscodes.com](https://artemiscodes.com), the personal site of Art
 | Home | [/](https://artemiscodes.com/) |
 | Talks and speaker kit | [/talks/](https://artemiscodes.com/talks/) |
 | Portfolio | [/portfolio/](https://artemiscodes.com/portfolio/) |
+| Media kit | [/mediakit/](https://artemiscodes.com/mediakit/) |
 | Links | [/links/](https://artemiscodes.com/links/) |
 | App support and privacy pages | `/palermo/`, `/vres-ta-10/`, `/samurai-sudoku-dojo/` |
 | For LLMs | [/llms.txt](https://artemiscodes.com/llms.txt) |
