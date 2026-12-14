@@ -2,7 +2,7 @@
 
 > Full stack engineer, DevRel, public speaker, and tech content creator based in Athens. Building products, speaking about AI agents in production, and teaching people to build with AI.
 
-Artemis Leonardou (known online as Artemis Codes, @artemis.codes) is a 19-year-old engineer, public speaker, and content creator. She is a Software Engineer and DevRel at NOFire AI and an Informatics student at NKUA (Top 1%). Her main Instagram (@artemis.codes) has 590k+ monthly views and 8k followers, growing rapidly.
+Artemis Leonardou (known online as Artemis Codes, @artemis.codes) is a 20-year-old engineer, public speaker, and content creator. She is a Software Engineer and DevRel at NOFire AI and an Informatics student at NKUA (Top 1%). She has 30k followers across Instagram, TikTok, YouTube and LinkedIn, and 2.5M+ views in the last 90 days on Instagram and TikTok (read on 14 December 2026).
 
 ## What she does
 
@@ -13,12 +13,15 @@ Artemis Leonardou (known online as Artemis Codes, @artemis.codes) is a 19-year-o
 
 ## Creator profile
 
-- Instagram: @artemis.codes (main account, 590k+ monthly views, 8k followers)
-- TikTok: @artemis.codes
-- YouTube: @artemiscodes
-- Audience: Tier-1 (US, EU, AU, CA) tech and builder audience
+- Media kit, with all numbers, top videos and how to work together: https://artemiscodes.com/mediakit/
+- Instagram: @artemis.codes (11.3k followers, 1.59M views in the last 90 days)
+- TikTok: @artemis.codes (6k followers, 908k views in the last 60 days)
+- LinkedIn: artemisln (7.6k followers, 1.07M impressions in the last year)
+- YouTube: @artemiscodes (5k subscribers)
+- Best video: 967k views on Instagram
+- Audience: developers and CS students. Most of the short-form audience is in Greece and Cyprus and the videos are in Greek. LinkedIn and conference talks are in English
 - Content style: fast-paced, educational, practical: shows real builds with real prompts
-- Brand experience: NOFire AI, Intel (Student Ambassador)
+- Brands worked with: Lovable, Skywork, HIX AI, Genpire, Tripo AI, Taku, Tesana, linq, Ministry of Testing. Also Intel (Student Ambassador)
 
 ## Developer profile
 
@@ -36,16 +39,17 @@ Available for conference talks and workshops. Topics: AI agents and production s
 
 Upcoming speaking engagements:
 
-- **Conf42 Observability 2026** (Sep 10, 2026, online): talk. https://www.conf42.com/obs2026
-- **DevConf.US 2026** (Sep 24-25, 2026, Boston University): "The End of the Junior Developer: How Gen Z Builders Are Redefining Engineering Culture" (talk). https://www.devconf.info/us/
-- **SREday San Francisco** (Oct 2026, San Francisco, CA): talk. https://sreday.com/
-- **PROW 2026** (Oct 30, 2026, Timisoara, Romania): talk. https://prow.ro/
-- **JSNation US 2026** (Nov 16 and 19, 2026, Greater New York): "What I Actually Test Before AI-Written Code Ships to Production" (talk). https://gitnation.com/events/jsnation-us-2026
-- **Open Conf 2026** (Nov 20-21, 2026, Athens): "Zero to MVP: Build & Deploy an Airbnb Clone with AI in 60 Minutes" (hands-on workshop). https://open-conf.gr/
-- **XtremeAI 2026** (Nov 24, 2026, online): talk. https://xtremeai.dev/2026/about/
+- **Athens Kubernetes Meetup vol. 29** (Dec 18, 2026, Athens): talk. https://www.meetup.com/athens-kubernetes-meetup/
 
 Past speaking engagements:
 
+- **XtremeAI 2026** (Nov 24, 2026, online): "What I Actually Test Before AI-Written Code Ships to Production" (talk). https://xtremeai.dev/2026/about/
+- **Open Conf 2026** (Nov 21, 2026, Athens): "Why Every AI-Built App Looks the Same, and How to Fix Yours" (workshop). https://open-conf.gr/
+- **JSNation US 2026** (Nov 19, 2026, online): "What I Actually Test Before AI-Written Code Ships to Production" (talk). https://gitnation.com/events/jsnation-us-2026
+- **PROW 2026** (Oct 30, 2026, Timisoara, Romania): "What Would You Learn If Coding Were Free?" (fireside chat). https://prow.ro/
+- **SREday San Francisco** (Oct 2, 2026, San Francisco, CA): "The Junior Engineer Is Gone and Your On-Call Has Not Noticed" (lightning talk). https://sreday.com/2026-san-francisco-q4/
+- **DevConf.US 2026** (Sep 25, 2026, Boston University): "The End of the Junior Developer: How Gen Z Builders Are Redefining Engineering Culture" (talk). https://www.devconf.info/us/
+- **Conf42 Observability 2026** (Sep 10, 2026, online): "Three Hours Debugging Code I Never Wrote" (talk). https://www.conf42.com/obs2026
 - **React Summit 2026** (Jun 2026, Amsterdam): "University is My Side Hustle: How Gen Z Builders Ship to Production" (talk). https://gitnation.com/events/react-summit-2026
 - **TechBiz 2026** (Mar 2026, OTEAcademy, Athens): "Vibecoding: The End of Traditional Engineering & How to Build in the Age of AI" (talk). https://www.dept.aueb.gr/en/node/34702
 - **Cursor Meetup Athens** (Mar 2026, Athens): community talk on building with AI coding agents. https://luma.com/7p55ngp0
@@ -67,6 +71,7 @@ Email: artemis.leona@gmail.com
 ## Links
 
 - Website: https://artemiscodes.com
+- Media kit: https://artemiscodes.com/mediakit/
 - Talks and speaking: https://artemiscodes.com/talks
 - Dev portfolio: https://artemiscodes.com/portfolio
 - Instagram: https://www.instagram.com/artemis.codes/
